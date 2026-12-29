@@ -8,3 +8,4 @@ ivan@github:~$ ls highlights/
 sbp-forge   Oct 2026   In-game mod that
                        generates working Satisfactory factory blueprints
 ```
+[linktree](www.haievyi.ca)
